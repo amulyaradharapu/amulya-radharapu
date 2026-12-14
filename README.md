@@ -105,7 +105,7 @@ Technologies: SAP Joule Studio, AI Agents, SAP Business Processes.
 
 ##  Let's Connect
 
-- LinkedIn: [Amulya Radharapu](https://www.linkedin.com/in/amulya-radharapu/)
+- LinkedIn: [Amulya Radharapu](https://www.linkedin.com/in/amulyaradharapu)
 - GitHub: [amulya-radharapu](https://github.com/amulya-radharapu)
 
 I'm interested in connecting with SAP professionals, developers, and technology enthusiasts to learn, collaborate, and grow in the SAP ecosystem.
