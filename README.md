@@ -1,5 +1,5 @@
 ```markdown
-# Hi there, I'm Amulya Radharapu 
+# Hi there, I'm Amulya Radharapu 👋
 
 ### Aspiring SAP ABAP Developer | SAP S/4HANA | SAP Joule AI Agents
 
@@ -8,7 +8,7 @@ I'm an aspiring SAP ABAP Developer passionate about enterprise application devel
 I have completed SAP ABAP training and enjoy building practical projects, exploring SAP development technologies, and understanding how SAP solutions address real-world business requirements.
 ---
 
-## Technical Skills
+## 🚀 Technical Skills
 
 SAP ABAP Development
 - ABAP Reports (Classical & Interactive)
@@ -44,7 +44,7 @@ Programming Languages
 - Python (Basic)
 ---
 
-## Featured Projects
+## 💻 Featured Projects
 
 ### 1. SAP ABAP Development Projects
 
@@ -62,7 +62,8 @@ Projects include:
 - BAPI-Based Bank Master Creation
 
 Technologies: SAP ABAP, DDIC, Open SQL, ALV, BAPI, Smart Forms, SAP Tables.
- [Explore My SAP ABAP Projects](https://github.com/amulya-radharapu/sap-abap)
+
+🔗 [Explore My SAP ABAP Projects](https://github.com/amulya-radharapu/sap-abap)
 ---
 
 ### 2. SAP Joule AI Agents
@@ -79,10 +80,10 @@ Learning and practice scenarios include:
 
 Technologies: SAP Joule Studio, AI Agents, SAP Business Processes.
 
- [Explore My GitHub Repositories](https://github.com/amulya-radharapu)
+🔗 [Explore My GitHub Repositories](https://github.com/amulya-radharapu)
 ---
 
-##  SAP Learning & Certifications
+## 🎓 SAP Learning & Certifications
 
 - EMAX – SAP ABAP Certificate
 - ABAP Basics Certificate
@@ -91,7 +92,7 @@ Technologies: SAP Joule Studio, AI Agents, SAP Business Processes.
 - SAP Joule Studio – Learning and Practice
 ---
 
-##  Currently Learning
+## 🌱 Currently Learning
 
 - Advanced ABAP Programming
 - SAP S/4HANA Development
@@ -102,7 +103,7 @@ Technologies: SAP Joule Studio, AI Agents, SAP Business Processes.
 - SAP Joule and AI Agent Development
 ---
 
-##  Let's Connect
+## 🤝 Let's Connect
 
 - LinkedIn: [Amulya Radharapu](https://www.linkedin.com/in/amulya-radharapu/)
 - GitHub: [amulya-radharapu](https://github.com/amulya-radharapu)
@@ -110,7 +111,7 @@ Technologies: SAP Joule Studio, AI Agents, SAP Business Processes.
 I'm interested in connecting with SAP professionals, developers, and technology enthusiasts to learn, collaborate, and grow in the SAP ecosystem.
 ---
 
- If you find my projects useful, consider giving them a star!
+⭐ If you find my projects useful, consider giving them a star!
 
 Thanks for visiting my profile!
 ```
